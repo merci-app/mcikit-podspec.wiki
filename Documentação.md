@@ -56,10 +56,10 @@ Quando for realizar uma entrega na App Store é necessário dizer que está send
 Para configurar o MCIKit em seu projeto adicione as dependências no `Podfile`:
 
 ```ruby
-    pod 'MCIKit', :git =>'https://github.com/merci-app/mcikit-podspec', :tag => "1.9.1"
-    pod 'MarketPlaceKit', :git =>'https://github.com/merci-app/marketplacekit-podspec', :tag => "1.9.0"
-    pod 'PayKit', :git =>'https://github.com/merci-app/paykit-podspec', :tag => "1.9.0"
-    pod 'WithdrawalKit', :git =>'https://github.com/merci-app/withdrawalkit-podspec', :tag => "1.9.0"
+    pod 'MCIKit', :git =>'https://github.com/merci-app/mcikit-podspec', :tag => "1.9.2"
+    pod 'MarketPlaceKit', :git =>'https://github.com/merci-app/marketplacekit-podspec', :tag => "1.9.2"
+    pod 'PayKit', :git =>'https://github.com/merci-app/paykit-podspec', :tag => "1.9.2"
+    pod 'WithdrawalKit', :git =>'https://github.com/merci-app/withdrawalkit-podspec', :tag => "1.9.2"
 
  ########
  # Workaround until Cocoapdos fix 'IPHONEOS_DEPLOYMENT_TARGET' is set to 8.0
