@@ -17,7 +17,7 @@ Quando for realizar uma entrega na App Store é necessário dizer que está send
 ## Pré-Requisitos
 ````ruby
     - iOS version: 10.0 ou superior
-    - Swift: 5.3.0
+    - Swift: 5.4.0
     - CocoaPods
     - Info.plist
 ````
