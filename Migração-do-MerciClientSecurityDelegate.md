@@ -1,8 +1,8 @@
 # Migração do SecurityDelegate
 
-O protocolo `MerciClientSecurityDelegate` foi atualizado e agora ele conta com duas funções
-- `externalToken`
-- `retryToken`
+A partir da v1.9.3 o protocolo `MerciClientSecurityDelegate` foi atualizada e passou a contar com duas funções
+* `externalToken`: nesta função deve ser informado o token de sessão gerenciado pelo aplicativo
+* `retryToken`: esta função será executada caso o token de sessão informado em `externalToken` for inválido. Nesta função o aplicativo tem a oportunidade de gerar e retornar um novo token de sessão que seja válido
 
 ## Exemplo
 
@@ -12,11 +12,13 @@ import MerciKit
 class SampleSecurityDelegate: MerciClientSecurityDelegate {
 
     public func externalToken(completion: @escaping (Result<String, Error>) -> Void) {
-        completion(.success("0123456789"))
+        let currentSessionToken = ... // Retrieve current session token
+        completion(.success(currentSessionToken)) 
     }
     
     public func retryToken(status: String, completion: @escaping (Result<String, Error>) -> Void) {
-        completion(.success("0123456789"))
+        let newSessionToken = ... // Generate a new session token
+        completion(.success(newSessionToken))
     }
 
 }
