@@ -22,6 +22,11 @@ Quando for realizar uma entrega na App Store é necessário dizer que está send
     - Info.plist
 ````
 
+## Credenciais:
+Para instanciar a SDK, são necessárias as credenciais abaixo, que são fornecidas pela Dock:
+- Client-Id
+- Client-Secret
+
 ## Dependências:
 
 ### CocoaPods
