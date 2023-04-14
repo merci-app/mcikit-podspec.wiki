@@ -125,8 +125,8 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
        
         Merci.instantiate(
-            clientId: <#String#>,
-            clientSecret: <#String#>,
+            clientId: <#String#>, // Veja o tópico Credenciais acima
+            clientSecret: <#String#>, // Veja o tópico Credenciais acima
             environment: <#MerciEnvironment>,
             clientName: <#String?#>,
             homeImage: <#UIImage?#>,
