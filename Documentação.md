@@ -421,13 +421,13 @@ Objeto retornado na notificação:
 ### Address sanitizer
 
 Exemplo de runtime error ao acessar alguma feature da SDK:
-`Address 0x00016a808200 is a wild pointer inside of access range of size 0x000000000001.
+```Address 0x00016a808200 is a wild pointer inside of access range of size 0x000000000001.
 SUMMARY: AddressSanitizer: bad-free (/private/var/containers/Bundle/Application/B5A53E42-139B-4CD6-9666-2583934022C3/SDKTester+Pods.app/Frameworks/libclang_rt.asan_ios_dynamic.dylib:arm64e+0x53438) in wrap_free+0x98
 ==1377==ABORTING
 warning: Module "/Users/rodrigobrauwers/Library/Developer/Xcode/DerivedData/Sample-cabgnrfbofthefbyvbylruutvhct/Build/Products/Debug-iphoneos/SDKTester+Pods.app/Frameworks/libclang_rt.asan_ios_dynamic.dylib" uses triple "arm64e-apple-ios14.0.0", which is not compatible with the target triple "arm64-apple-ios10.0.0". Enabling per-module Swift scratch context.
-AddressSanitizer report breakpoint hit. Use 'thread info -s' to get extended information about the report.`
+AddressSanitizer report breakpoint hit. Use 'thread info -s' to get extended information about the report.```
 
 Solução: desabilitar o _address sanitizer_ nas configurações do _scheme_, conforme ilustrado abaixo.
-
+![Address sanitizer](https://github.com/merci-app/mcikit-podspec/blob/master/Screenshots/address-sanitizer.png)
 
 [Merci @ 2021](https://merci.com.br)
